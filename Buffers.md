@@ -9,6 +9,3 @@ A simple way to visualize what a buffer is, is to represent it as **_an array of
 `const aSimpleBuffer = Buffer.alloc(5);`
 ### Create a buffer form a String
 `const bufferFromString = Buffer.from('hello world');`
-
-
-# Streams
