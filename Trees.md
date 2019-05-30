@@ -2,8 +2,8 @@
 Trees are non-linear data structures, they organize data hierarchically.
 
 ## Analogy
-Like in a family tree, the parents are above the children, hence we can say it is organized hierarchically
-Like in an organizational chart, the CEO is above the managers and so on
+Like in a family tree, the parents are above the children, hence we can say it is organized hierarchically   
+Like in an organizational chart, the CEO is above the managers and so on    
 The DOM is also a tree
 
 ## Terminology summary
