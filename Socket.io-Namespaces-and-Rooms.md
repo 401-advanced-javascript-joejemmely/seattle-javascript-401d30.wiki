@@ -1,5 +1,3 @@
-# Socket.io - Namespaces and rooms
-
 ## Slack Analogy
 
 | Queue Server |     | Slack      |
