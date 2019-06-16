@@ -10,14 +10,6 @@ function Greet({ name }) {
 <Greet name="joe" />;
 ```
 
-### Props can be function
-
-```javascript
-function Clock({ currentTime }) {
-  return <div>It is {}</div>;
-}
-```
-
 ## Function component
 
 Also called functional or stateless component. As the name implies, they don't have state. They are static, once the component has been rendered, it's not possible to change its content.
