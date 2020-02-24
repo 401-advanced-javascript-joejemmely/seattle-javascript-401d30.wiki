@@ -3,7 +3,7 @@
 * table based
 * predefined schema
 * vertically scalable -> increase horse-power of the hardware
-* SQL (**S**rtucture **Q**uery **L**anguage)
+* SQL (**S**tructure **Q**uery **L**anguage)
 * Great for complexe queries
 
 ### Examples of SQL DBs
